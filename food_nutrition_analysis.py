@@ -1,3 +1,9 @@
+'''
+Author: VK
+Date: 13/07/24
+primary component: Google gemini api
+'''
+
 # Import necessary libraries
 import streamlit as st
 from dotenv import load_dotenv, find_dotenv
